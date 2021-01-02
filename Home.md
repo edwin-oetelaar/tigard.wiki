@@ -45,12 +45,11 @@ So we can now say that we have another USB serial port. Looks fine.
 
 # Test 2 : Uart connection
 
-**Note **
+**Note**
 
 We do not have the target voltage switch installed so it corresponds to the VTGT position of the switch (the target must supply power/voltage for the level shifters)
 
-![test](placeholder.jpg)
-
+![test](https://raw.githubusercontent.com/edwin-oetelaar/tigard/master/IMG_20210102_194803_090.jpg)
 
 use minicom to connect to the serial ports
 
