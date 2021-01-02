@@ -4,7 +4,7 @@ This text is written by **#oetelx** based on experience with the Eduino.io versi
 The board is supposed to be 100% compatible with the original, so things will apply on original too.
 
 TL;DR for Uart TX to work : 
-** Tigard FT2232 respects flow control and CTS needs to be pulled LOW, so connect the CTS pin on the Tigard to Ground level ! **
+**Tigard FT2232 respects flow control and CTS needs to be pulled LOW, so connect the CTS pin on the Tigard to Ground level !**
 
 # First test
 
@@ -76,7 +76,7 @@ The TX LED is not blinking, this means the FT2232 is not sending data, but why?
 
 We need to investigate, what is the default level of RTS and CTS and does minicom respect flow control?
 
-**Long story short : the FT2232 respects flow control and CTS needs to be pulled LOW, so connect the CTS pin on the Tigard to Ground level ! **
+**Long story short : the FT2232 respects flow control and CTS needs to be pulled LOW, so connect the CTS pin on the Tigard to Ground level !**
 
 Now it works fine.
 
